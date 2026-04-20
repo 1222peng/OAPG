@@ -131,7 +131,6 @@ OAPG-review/
 |   |-- README.md
 |   `-- sample/
 |       `-- oapg_sample.json
-|-- EAAI (13).pdf
 |-- requirements.txt
 |-- .gitignore
 `-- README.md
