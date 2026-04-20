@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+outputs/
+baselines/**/__pycache__/
+baselines/**/logs/
+baselines/**/outputs*/
+paper_extract.txt

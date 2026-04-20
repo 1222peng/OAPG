@@ -1,0 +1,15 @@
+{
+    "source": "",
+    "label": "",
+    "final_degree": "",
+    "debate_topic": "",
+    "debate_answer": "",
+    "round": "",
+    "summary": "",
+    "player_meta_prompt": "",
+    "moderator_meta_prompt": "",
+    "grade1_prompt": "Please pretend to be a reader at Level 1, and assess whether you can understand the following text.",
+    "grade2_prompt": "Please pretend to be a reader at Level 2, and assess whether you can understand the following text.",
+    "grade3_prompt": "Please pretend to be a reader at Level 3, and assess whether you can understand the following text.",
+    "grade4_prompt": "Please pretend to be a reader at Level 4, and assess whether you can understand the following text.",
+     }

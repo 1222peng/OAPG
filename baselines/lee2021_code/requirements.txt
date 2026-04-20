@@ -1,0 +1,6 @@
+torch>=1.12
+transformers>=4.30
+scikit-learn>=1.0
+numpy>=1.21
+# optional secondary classifier backend (needed only when --secondary xgb)
+# xgboost>=1.6
