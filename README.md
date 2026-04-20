@@ -145,7 +145,6 @@ If you want the fastest path through the repository:
 2. Open [`code/OAPG.py`](code/OAPG.py) to inspect the prediction flow.
 3. Check [`code/utils/degree.py`](code/utils/degree.py) to see how grade-specific endpoints are queried.
 4. Browse [`baselines/README.md`](baselines/README.md) for the comparison setup.
-5. Use `EAAI (13).pdf` for the full manuscript context.
 
 ## Anonymous Review Notes
 
