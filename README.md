@@ -70,7 +70,6 @@ This gives the framework three appealing properties:
 | `code/test.py` | Evaluation utility for saved prediction JSON files |
 | `data/sample/oapg_sample.json` | Minimal smoke-test dataset |
 | `baselines/` | Comparison methods used for experimental evaluation |
-| `EAAI (13).pdf` | Manuscript included for anonymous review |
 
 ## Baselines Included
 
