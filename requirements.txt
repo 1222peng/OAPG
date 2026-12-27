@@ -1,0 +1,8 @@
+llamafactory==0.9.3
+transformers==4.52.4
+peft==0.15.2
+torch==2.7.1
+pyarrow==20.0.0
+datasketch==1.6.5
+numpy==1.26.4
+scikit-learn==1.6.1

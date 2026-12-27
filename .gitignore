@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+outputs_*/
+baselines/processed_data/
+_dapt_cache/
+*.log
+tmp/
+dist/
+.ruff_cache/
+data/*
+!data/README.md
+!data/onestopenglish/

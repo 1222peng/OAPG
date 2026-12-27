@@ -1,0 +1,6 @@
+{
+  "weebit":    {"grades": 5,  "epochs": 3, "lr": 5e-5, "warmup_steps": 24, "train_size": 2495},
+  "cambridge": {"grades": 5,  "epochs": 5, "lr": 3e-5, "warmup_steps": 4,  "train_size": 240},
+  "onestope":  {"grades": 3,  "epochs": 5, "lr": 5e-5, "warmup_steps": 7,  "train_size": 453},
+  "cmer":      {"grades": 12, "epochs": 3, "lr": 5e-5, "warmup_steps": 17, "train_size": 1802}
+}
